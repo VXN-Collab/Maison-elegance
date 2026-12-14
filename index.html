@@ -1,1 +1,223 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maison Élégance | Exklusiv hårsalong</title>
+<style>
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;background:#f8f4ed;color:#382c25;font-family:Arial,sans-serif}
+h1,h2,h3{font-family:Georgia,serif;font-weight:400}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 6%;background:#241c18;color:#e5cda3;flex-wrap:wrap;gap:15px}
+.logo{font-family:Georgia,serif;font-size:23px;letter-spacing:2px}
+nav a{color:#e5cda3;text-decoration:none;margin-left:12px;font-size:12px}
+.hero{min-height:85vh;background:linear-gradient(#20150d77,#20150dbb),url('https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1600&q=85') center/cover;display:flex;align-items:center;justify-content:center;text-align:center;color:white;padding:30px}
+.hero h1{font-size:clamp(48px,9vw,95px);margin:20px 0}
+.eyebrow{letter-spacing:5px;font-size:11px;text-transform:uppercase;color:#b38c54}
+.hero .eyebrow{color:#e5cda3}
+.hero p{line-height:1.8}
+.btn{display:inline-block;background:#b38c54;color:white;padding:16px 30px;border:0;text-decoration:none;cursor:pointer;letter-spacing:2px;font-size:12px}
+section{padding:75px 7%}
+.heading{text-align:center;margin-bottom:40px}
+h2{font-size:40px;margin:12px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px}
+.service{background:white;padding:32px;border:1px solid #e6d9c6}
+.service h3{font-size:26px;margin:15px 0}
+.service p{color:#796c61;line-height:1.7}
+.price{font-size:24px;color:#a27c43;margin:20px 0}
+.about{background:#30251e;color:#f8f4ed;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:40px;align-items:center}
+.about img{width:100%;height:420px;object-fit:cover}
+.about p{line-height:1.9;color:#d7c6b3}
+.gallery img{width:100%;height:300px;object-fit:cover}
+.team{text-align:center;background:#eee5d8}
+.person{padding:30px;background:#f8f4ed}
+.person h3{font-size:28px}
+.booking{background:#241c18;color:white}
+form{max-width:650px;margin:auto;display:grid;gap:16px}
+input,select{width:100%;padding:16px;border:1px solid #bba78d;background:#fff;color:#382c25;font-size:16px}
+label{font-size:13px;color:#e5cda3}
+.notice{text-align:center;font-size:13px;line-height:1.6;color:#c9b9a5}
+#success{display:none;background:#dcebdd;color:#285b35;padding:20px;text-align:center}
+footer{text-align:center;background:#17110e;color:#c8b69e;padding:40px 20px;font-size:12px;line-height:2}
+.brand{letter-spacing:5px;color:#e5cda3;font-size:18px}
+</style>
+</head>
+<body>
 
+<nav>
+<div class="logo">MAISON ÉLÉGANCE</div>
+<div>
+<a href="#services">BEHANDLINGAR</a>
+<a href="#about">OM OSS</a>
+<a href="#booking">BOKA</a>
+</div>
+</nav>
+
+<header class="hero">
+<div>
+<div class="eyebrow">Exklusiv hårvård · Stockholm</div>
+<h1>Maison Élégance</h1>
+<p>Skönhet i varje detalj.<br>En upplevelse skapad för dig.</p>
+<a class="btn" href="#booking">BOKA DIN TID</a>
+</div>
+</header>
+
+<section id="services">
+<div class="heading">
+<div class="eyebrow">Våra behandlingar</div>
+<h2>Din skönhet. Vår passion.</h2>
+</div>
+<div class="grid">
+
+<div class="service">
+<h3>Klippning</h3>
+<p>Personlig konsultation, tvätt, klippning och styling.</p>
+<div class="price">599 kr</div>
+<a class="btn" href="#booking" onclick="choose('Klippning')">BOKA</a>
+</div>
+
+<div class="service">
+<h3>Färg & Balayage</h3>
+<p>Vackra nyanser och naturliga övergångar anpassade efter dig.</p>
+<div class="price">Från 1 495 kr</div>
+<a class="btn" href="#booking" onclick="choose('Färg & Balayage')">BOKA</a>
+</div>
+
+<div class="service">
+<h3>Hårbehandling</h3>
+<p>Ge ditt hår ny glans, styrka och återfuktning.</p>
+<div class="price">449 kr</div>
+<a class="btn" href="#booking" onclick="choose('Hårbehandling')">BOKA</a>
+</div>
+
+<div class="service">
+<h3>Styling</h3>
+<p>Elegant styling för vardagen och livets speciella tillfällen.</p>
+<div class="price">699 kr</div>
+<a class="btn" href="#booking" onclick="choose('Styling')">BOKA</a>
+</div>
+
+</div>
+</section>
+
+<section class="about" id="about">
+<img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?w=900&q=85" alt="Elegant salong">
+<div>
+<div class="eyebrow">Om Maison Élégance</div>
+<h2>Mer än bara en salong.</h2>
+<p>Vi tror att skönhet handlar om att känna sig bekväm, självsäker och uppskattad. Hos oss möts hantverk, kreativitet och personlig service i en elegant miljö.</p>
+<p>Varje behandling anpassas efter dina önskemål och ditt unika uttryck.</p>
+<a class="btn" href="#booking">UPPLEV SKILLNADEN</a>
+</div>
+</section>
+
+<section class="gallery">
+<div class="heading">
+<div class="eyebrow">Inspiration</div>
+<h2>Skönhet utan kompromisser.</h2>
+</div>
+<div class="grid">
+<img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=700&q=85" alt="Hårstyling">
+<img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=700&q=85" alt="Hårvård">
+<img src="https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?w=700&q=85" alt="Skönhetsbehandling">
+</div>
+</section>
+
+<section class="team">
+<div class="heading">
+<div class="eyebrow">Vårt team</div>
+<h2>Möt våra stylister.</h2>
+</div>
+<div class="grid">
+<div class="person">
+<h3>Emma</h3>
+<p>Senior Stylist</p>
+</div>
+<div class="person">
+<h3>Sofia</h3>
+<p>Color Specialist</p>
+</div>
+<div class="person">
+<h3>Lea</h3>
+<p>Hair & Beauty Stylist</p>
+</div>
+</div>
+</section>
+
+<section class="booking" id="booking">
+<div class="heading">
+<div class="eyebrow">Din nästa upplevelse</div>
+<h2>Boka din behandling.</h2>
+</div>
+
+<form id="bookingForm">
+<label for="name">Ditt namn</label>
+<input id="name" placeholder="För- och efternamn" required>
+
+<label for="email">E-post</label>
+<input id="email" type="email" placeholder="Din e-postadress" required>
+
+<label for="service">Behandling</label>
+<select id="service" required>
+<option value="">Välj behandling</option>
+<option>Klippning</option>
+<option>Färg & Balayage</option>
+<option>Hårbehandling</option>
+<option>Styling</option>
+</select>
+
+<label for="stylist">Stylist</label>
+<select id="stylist" required>
+<option>Valfri stylist</option>
+<option>Emma</option>
+<option>Sofia</option>
+<option>Lea</option>
+</select>
+
+<label for="date">Datum</label>
+<input type="date" id="date" required>
+
+<label for="time">Tid</label>
+<select id="time" required>
+<option value="">Välj tid</option>
+<option>09:00</option>
+<option>10:00</option>
+<option>11:00</option>
+<option>12:00</option>
+<option>13:00</option>
+<option>14:00</option>
+<option>15:00</option>
+<option>16:00</option>
+<option>17:00</option>
+</select>
+
+<button class="btn" type="submit">BEKRÄFTA DEMOBOKNING</button>
+<p class="notice">Detta är en demonstrationssida. Ingen riktig bokning görs och inga uppgifter skickas eller sparas.</p>
+<div id="success" role="status">Tack! Din demobokning har genomförts.</div>
+</form>
+</section>
+
+<footer>
+<p>MAISON ÉLÉGANCE</p>
+<p>Fiktiv salong · Portfolio Project 002</p>
+<p>Designed & Developed by</p>
+<div class="brand">NOVEXARYN</div>
+<p>BEYOND EXPECTATIONS.</p>
+</footer>
+
+<script>
+function choose(service){
+document.getElementById('service').value=service;
+}
+const today=new Date();
+const localDate=new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().split('T')[0];
+document.getElementById('date').min=localDate;
+document.getElementById('bookingForm').addEventListener('submit',function(e){
+e.preventDefault();
+this.reset();
+document.getElementById('success').style.display='block';
+});
+</script>
+
+</body>
+</html>
